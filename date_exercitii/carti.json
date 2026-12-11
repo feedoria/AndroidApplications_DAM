@@ -1,7 +1,7 @@
 {"carti":[
-{"Titlu":"Ion","Autor":"Liviu Rebreanu","An":"1920","Pret":"45.5","Disponibila":"true"},
-{"Titlu":"Enigma Otiliei","Autor":"George Calinescu","An":"1938","Pret":"39.9","Disponibila":"false"},
-{"Titlu":"Baltagul","Autor":"Mihail Sadoveanu","An":"1930","Pret":"25","Disponibila":"true"},
-{"Titlu":"Maitreyi","Autor":"Mircea Eliade","An":"1933","Pret":"32","Disponibila":"true"},
-{"Titlu":"Padurea spanzuratilor","Autor":"Liviu Rebreanu","An":"1922","Pret":"41","Disponibila":"false"}
+{"Titlu":"Ion","Autor":"Liviu Rebreanu","DataAparitiei":"11/20/1920","Pret":"45.5","Disponibila":"true"},
+{"Titlu":"Enigma Otiliei","Autor":"George Calinescu","DataAparitiei":"03/10/1938","Pret":"39.9","Disponibila":"false"},
+{"Titlu":"Baltagul","Autor":"Mihail Sadoveanu","DataAparitiei":"05/15/1930","Pret":"25","Disponibila":"true"},
+{"Titlu":"Maitreyi","Autor":"Mircea Eliade","DataAparitiei":"09/01/1933","Pret":"32","Disponibila":"true"},
+{"Titlu":"Padurea spanzuratilor","Autor":"Liviu Rebreanu","DataAparitiei":"02/12/1922","Pret":"41","Disponibila":"false"}
 ]}
