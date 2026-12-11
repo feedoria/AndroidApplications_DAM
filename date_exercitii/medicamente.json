@@ -1,0 +1,7 @@
+{"medicamente":[
+{"Denumire":"Paracetamol","Producator":"Zentiva","Pret":"8.5","Stoc":"120","Compensat":"true"},
+{"Denumire":"Nurofen","Producator":"Reckitt","Pret":"22","Stoc":"45","Compensat":"false"},
+{"Denumire":"Augmentin","Producator":"GSK","Pret":"35","Stoc":"30","Compensat":"true"},
+{"Denumire":"Aspirina","Producator":"Bayer","Pret":"12","Stoc":"200","Compensat":"false"},
+{"Denumire":"Algocalmin","Producator":"Zentiva","Pret":"9","Stoc":"80","Compensat":"true"}
+]}

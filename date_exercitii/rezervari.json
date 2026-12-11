@@ -1,0 +1,6 @@
+{"rezervari":[
+{"Client":"Ana Pop","DataRezervare":"12/24/2026","NrPersoane":"4","Masa":"Terasa","Achitat":"true"},
+{"Client":"Mihai Ene","DataRezervare":"12/31/2026","NrPersoane":"8","Masa":"Salon","Achitat":"false"},
+{"Client":"Ioana Dan","DataRezervare":"01/05/2027","NrPersoane":"2","Masa":"Terasa","Achitat":"true"},
+{"Client":"Radu Ilie","DataRezervare":"01/14/2027","NrPersoane":"6","Masa":"Salon","Achitat":"true"}
+]}
