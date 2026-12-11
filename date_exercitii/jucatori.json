@@ -1,0 +1,8 @@
+{"jucatori":[
+{"Nume":"Ionut Pop","Echipa":"Rapid","Pozitie":"Atacant","Goluri":"14","Salariu":"12000.5","Accidentat":"false"},
+{"Nume":"Mihai Stan","Echipa":"Dinamo","Pozitie":"Mijlocas","Goluri":"6","Salariu":"8000","Accidentat":"true"},
+{"Nume":"Andrei Dobre","Echipa":"Rapid","Pozitie":"Fundas","Goluri":"2","Salariu":"7000","Accidentat":"false"},
+{"Nume":"Vlad Ene","Echipa":"FCSB","Pozitie":"Atacant","Goluri":"17","Salariu":"15000","Accidentat":"false"},
+{"Nume":"Radu Ilie","Echipa":"Dinamo","Pozitie":"Atacant","Goluri":"11","Salariu":"9500","Accidentat":"false"},
+{"Nume":"Cristi Marin","Echipa":"FCSB","Pozitie":"Portar","Goluri":"0","Salariu":"6000","Accidentat":"true"}
+]}
